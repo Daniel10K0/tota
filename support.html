@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Поддержка — Магазин одежды</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .support-content { max-width: 600px; padding: 80px 40px; }
+    .support-content p { font-size: 16px; color: #5a4838; line-height: 1.8; margin-bottom: 40px; }
+    .contact-list { display: flex; flex-direction: column; gap: 16px; }
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background: rgba(255,250,244,0.7);
+      border: 1px solid rgba(107,76,42,0.2);
+      border-radius: 4px;
+      padding: 20px 24px;
+      text-decoration: none;
+      color: #1a1008;
+      transition: background 0.2s;
+    }
+    .contact-item:hover { background: rgba(139,69,19,0.08); }
+    .contact-item .icon { font-size: 28px; flex-shrink: 0; }
+    .contact-item .label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #9a7860;
+      margin-bottom: 4px;
+    }
+    .contact-item .value { font-size: 16px; font-weight: bold; color: #1a1008; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Магазин одежды</a>
+    <nav>
+      <a href="catalog.html">Каталог</a>
+      <a href="cabinet.html">Кабинет</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="support-content">
+
+      <h1>Под<br><span>держка</span></h1>
+      <p>Есть вопросы? Свяжитесь со мной любым удобным способом — отвечу как можно быстрее.</p>
+
+      <div class="contact-list">
+
+        <a class="contact-item" href="tel:+7XXXXXXXXXX">
+          <div class="icon">📞</div>
+          <div>
+            <div class="label">Телефон</div>
+            <div class="value">+7 (353) 543-23-46</div>
+          </div>
+        </a>
+
+        <a class="contact-item" href="https://t.me/ВАШ_НИК" target="_blank">
+          <div class="icon">✈️</div>
+          <div>
+            <div class="label">Telegram</div>
+            <div class="value">@Daniel10K0</div>
+          </div>
+        </a>
+
+        <a class="contact-item" href="mailto:ВАШ@EMAIL.RU">
+          <div class="icon">✉️</div>
+          <div>
+            <div class="label">Почта</div>
+            <div class="value">ioeotw@gmail.com</div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Магазин одежды</p>
+    <nav>
+      <a href="about.html">О нас</a>
+      <a href="support.html" class="active">Поддержка</a>
+    </nav>
+  </footer>
+
+</body>
+</html>

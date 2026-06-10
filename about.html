@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>О нас — Магазин одежды</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .about-content { max-width: 720px; padding: 80px 40px; }
+    .about-content h2 { font-size: 22px; font-weight: bold; color: #1a1008; margin: 40px 0 12px; }
+    .about-content p { font-size: 16px; color: #5a4838; line-height: 1.8; margin-bottom: 12px; }
+    .about-grid { display: grid; grid-template-columns: repeat(1, 200px); gap: 16px; margin: 40px 0; }
+    .about-card { background: rgba(255,250,244,0.7); border: 1px solid rgba(107,76,42,0.2); border-radius: 4px; padding: 24px; text-align: center; }
+    .about-card .num { font-size: 36px; font-weight: bold; color: #8b4513; display: block; margin-bottom: 6px; }
+    .about-card span:last-child { font-size: 13px; color: #9a7860; text-transform: uppercase; letter-spacing: 0.5px; }
+    .team-grid { display: grid; grid-template-columns: 240px; gap: 16px; margin-top: 16px; }
+    .team-card { background: rgba(255,250,244,0.7); border: 1px solid rgba(107,76,42,0.2); border-radius: 4px; padding: 20px; }
+    .team-card .avatar { width: 56px; height: 56px; border-radius: 50%; background: rgba(107,76,42,0.12); display: flex; align-items: center; justify-content: center; margin-bottom: 12px; font-size: 22px; }
+    .team-card .name { font-size: 15px; font-weight: bold; color: #1a1008; margin-bottom: 4px; }
+    .team-card .role { font-size: 12px; color: #9a7860; text-transform: uppercase; letter-spacing: 0.5px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Магазин одежды</a>
+    <nav>
+      <a href="catalog.html">Каталог</a>
+      <a href="cabinet.html">Кабинет</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="about-content">
+
+      <h1>О<br><span>себе</span></h1>
+      <p>Я создатель данного сайта который был разработан тяжелыми усилиями которые не сравнимы ни с чем прошу ценить мою работу.</p>
+
+      <div class="about-grid">
+        <div class="about-card">
+          <span class="num">4+</span>
+          <span>года на рынке</span>
+        </div>
+      </div>
+
+      <h2>Моя история</h2>
+      <p>Сайт начинался с нуля и был создан тяжелым трудом. За это время он вырос в полноценный онлайн-магазин одежды.</p>
+      <p>Я тщательно отбираю каждый товар и слежу за актуальными тенденциями моды.</p>
+
+      <h2>Моя команда</h2>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="avatar">👤</div>
+          <div class="name">Ефимов Данила Алексеевич</div>
+          <div class="role">Основатель</div>
+        </div>
+      </div>
+
+      <h2>Мои ценности</h2>
+      <p>— Качество превыше всего: я проверяю каждую позицию перед отправкой.</p>
+      <p>— Честные цены: никаких скрытых наценок.</p>
+      <p>— Быстрая доставка: отправляю заказы в течение 1–2 рабочих дней.</p>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Магазин одежды</p>
+    <nav>
+      <a href="about.html" class="active">О нас</a>
+      <a href="#">Доставка</a>
+      <a href="#">Контакты</a>
+    </nav>
+  </footer>
+
+</body>
+</html>

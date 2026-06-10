@@ -1,0 +1,102 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  color: #1a1008;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f0ebe3;
+  background-image:
+    repeating-linear-gradient(45deg, rgba(100,80,60,0.08) 0px, rgba(100,80,60,0.08) 1px, transparent 1px, transparent 10px),
+    repeating-linear-gradient(-45deg, rgba(100,80,60,0.08) 0px, rgba(100,80,60,0.08) 1px, transparent 1px, transparent 10px);
+  background-size: 14px 14px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  height: 60px;
+  background: #1e160e;
+  border-bottom: 2px solid #8b6a3e;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+  color: #f0e0c8;
+  text-decoration: none;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+header nav { display: flex; gap: 8px; }
+
+header nav a {
+  color: rgba(240,224,200,0.6);
+  text-decoration: none;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 6px 12px;
+  border-radius: 3px;
+}
+
+header nav a:hover,
+header nav a.active {
+  background: rgba(139,106,62,0.35);
+  color: #f0e0c8;
+}
+
+main {
+  flex: 1;
+  padding: 100px 40px 80px;
+}
+
+main h1 {
+  font-size: 64px;
+  font-weight: bold;
+  line-height: 1.1;
+  margin-bottom: 24px;
+  letter-spacing: -2px;
+}
+
+main h1 span { color: #8b4513; }
+
+main p {
+  font-size: 17px;
+  color: #5a4838;
+  line-height: 1.8;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 40px;
+  background: #1a1008;
+  border-top: 2px solid #8b6a3e;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+footer p {
+  font-size: 12px;
+  color: rgba(240,224,200,0.3);
+  letter-spacing: 0.5px;
+}
+
+footer nav { display: flex; gap: 20px; }
+
+footer nav a {
+  color: rgba(240,224,200,0.4);
+  text-decoration: none;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+footer nav a:hover,
+footer nav a.active { color: #f0e0c8; }

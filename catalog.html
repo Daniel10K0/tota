@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Каталог — Магазин одежды</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .catalog-content { padding: 80px 40px; }
+    .catalog-content h1 { margin-bottom: 40px; }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 24px;
+      max-width: 1100px;
+    }
+    .product-card {
+      background: rgba(255,250,244,0.85);
+      border: 1px solid rgba(107,76,42,0.2);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .product-img {
+      width: 100%;
+      height: 220px;
+      background: rgba(107,76,42,0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 64px;
+    }
+    .product-info { padding: 16px; }
+    .product-name {
+      font-size: 15px;
+      font-weight: bold;
+      color: #1a1008;
+      margin-bottom: 6px;
+    }
+    .product-desc {
+      font-size: 12px;
+      color: #9a7860;
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+    .product-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .product-price {
+      font-size: 18px;
+      font-weight: bold;
+      color: #8b4513;
+    }
+    .product-btn {
+      background: #8b4513;
+      color: #fff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 4px;
+      font-size: 12px;
+      cursor: pointer;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .product-btn:hover { background: #6b3410; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Магазин одежды</a>
+    <nav>
+      <a href="catalog.html" class="active">Каталог</a>
+      <a href="cabinet.html">Кабинет</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="catalog-content">
+
+      <h1>Каталог<br><span>товаров</span></h1>
+
+      <div class="product-grid">
+
+        <div class="product-card">
+          <div class="product-img">🧥</div>
+          <div class="product-info">
+            <div class="product-name">Пальто классическое</div>
+            <div class="product-desc">Шерстяное пальто оверсайз, тёмно-синее</div>
+            <div class="product-bottom">
+              <span class="product-price">4 990 ₽</span>
+              <button class="product-btn">Купить</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img">👕</div>
+          <div class="product-info">
+            <div class="product-name">Футболка базовая</div>
+            <div class="product-desc">100% хлопок, несколько цветов на выбор</div>
+            <div class="product-bottom">
+              <span class="product-price">890 ₽</span>
+              <button class="product-btn">Купить</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img">👖</div>
+          <div class="product-info">
+            <div class="product-name">Джинсы прямые</div>
+            <div class="product-desc">Классический крой, стрейч, светло-синие</div>
+            <div class="product-bottom">
+              <span class="product-price">2 490 ₽</span>
+              <button class="product-btn">Купить</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img">🧣</div>
+          <div class="product-info">
+            <div class="product-name">Шарф вязаный</div>
+            <div class="product-desc">Тёплый акриловый шарф, бежевый</div>
+            <div class="product-bottom">
+              <span class="product-price">690 ₽</span>
+              <button class="product-btn">Купить</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img">🧤</div>
+          <div class="product-info">
+            <div class="product-name">Перчатки кожаные</div>
+            <div class="product-desc">Натуральная кожа, утеплённые, коричневые</div>
+            <div class="product-bottom">
+              <span class="product-price">1 290 ₽</span>
+              <button class="product-btn">Купить</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Магазин одежды</p>
+    <nav>
+      <a href="about.html">О нас</a>
+      <a href="support.html">Поддержка</a>
+    </nav>
+  </footer>
+
+</body>
+</html>
